@@ -4,7 +4,7 @@ A simple self-introduction repository created as a part of my assignment to be p
 ## Self Introduction
 
 Hello! My name is **Sahil Kamble**, and I am currently pursuing a Bachelor of Technology (B.Tech) degree in Engineering.
-I am a curious person who enjoys learning new things and improving myself every day. In my free time, I like spending time with my friends and family, listening to music, and staying active.
+I am a curious person who enjoys learning new things and improving myself every day. In my free time, I like spending time with myself and my family, listening to music, and staying active.
 
 I believe that every day is an opportunity to learn something new and become a better version of myself.
 
