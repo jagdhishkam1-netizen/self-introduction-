@@ -1,7 +1,5 @@
 # self-introduction-
-A simple self-introduction repository created as a part of my assignment to be performed on GitHub. It contains my self introduction file.
-
-# 👋 Hello, I’m Sahil Kamble
+A simple self-introduction repository created as a part of my assignment to be performed on GitHub. It contains my self introduction file
 
 ## Self Introduction
 
